@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cubeMemoryFile", "cubeMemoryFile\cubeMemoryFile.vcxproj", "{2CD5B4B4-A07F-4CD7-B390-923BE54A59DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2CD5B4B4-A07F-4CD7-B390-923BE54A59DC}.Debug|x64.ActiveCfg = Debug|x64
+		{2CD5B4B4-A07F-4CD7-B390-923BE54A59DC}.Debug|x64.Build.0 = Debug|x64
+		{2CD5B4B4-A07F-4CD7-B390-923BE54A59DC}.Debug|x86.ActiveCfg = Debug|Win32
+		{2CD5B4B4-A07F-4CD7-B390-923BE54A59DC}.Debug|x86.Build.0 = Debug|Win32
+		{2CD5B4B4-A07F-4CD7-B390-923BE54A59DC}.Release|x64.ActiveCfg = Release|x64
+		{2CD5B4B4-A07F-4CD7-B390-923BE54A59DC}.Release|x64.Build.0 = Release|x64
+		{2CD5B4B4-A07F-4CD7-B390-923BE54A59DC}.Release|x86.ActiveCfg = Release|Win32
+		{2CD5B4B4-A07F-4CD7-B390-923BE54A59DC}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6DBD7FC0-919A-467D-AF5B-AA4C334A5A35}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+
+# C++ build artifacts
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+*.user
+
+# CMake (if used)
+CMakeFiles/
+CMakeCache.txt
